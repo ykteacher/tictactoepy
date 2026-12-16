@@ -1,0 +1,6 @@
+{
+  "name": "PyGrid",
+  "description": "Play Tic-Tac-Toe powered by live, editable Python 3 code running directly on the website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
